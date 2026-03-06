@@ -1,0 +1,15 @@
+export const ROLES = {
+  ADMIN: "ADMIN",
+  AGENT: "AGENT",
+  STUDENT: "STUDENT",
+  CLIENT: "CLIENT",
+  USER: "USER",
+  COMPLIANCE: "COMPLIANCE",
+  ACCOUNTANT: "ACCOUNTANT",
+  CONTROLLER: "CONTROLLER",
+};
+
+// export const ROLES_ENUMS = ["SUPER", "ADMIN", "CLIENT", "USER"];
+export const ROLES_ENUMS = Object.values(ROLES);
+
+export const USERS_ENUMS = [ROLES.TEACHER, ROLES.PARENT];

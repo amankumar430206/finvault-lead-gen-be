@@ -1,0 +1,17 @@
+export const MODELS = {
+  SESSION: "sessions",
+  CLIENTS: "clients",
+  USERS: "users",
+  ACCOUNT: "accounts",
+  POOL_ACCOUNT: "poolaccounts",
+  TRANSACTIONS: "transactions",
+  FEES: "fees",
+  PREFUND_REQUESTS: "prefundRequests",
+  ACCOUNT_REQUESTS: "accountRequests",
+  PAYMENT_REQUESTS: "paymentRequests",
+  CARD_REQUESTS: "cardRequests",
+  BUSINESS_DETAILS: "businessDetails",
+  KYC: "kyc",
+  KYC_PASSPORT: "kycpassport",
+  KYC_PAN: "kycpan",
+};

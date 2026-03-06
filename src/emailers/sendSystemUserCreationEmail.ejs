@@ -1,0 +1,55 @@
+<!-- onboarding-email.ejs -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to FinFan</title>
+  </head>
+
+  <body style="font-family: &quot;Poppins&quot;, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4">
+    <div style="max-width: 600px; margin: 0 auto; padding: 40px">
+      <div
+        style="background-color: #111111; color: #fff; padding: 30px; text-align: center; border-radius: 10px 10px 0 0"
+      >
+        <img
+          src="https://cdn.finfan.io/_next/image?url=/logo-finfan.png?&w=48&&q=100"
+          alt="FinFan Logo"
+          style="max-width: 100%; height: 50px; display: block; margin: 20px auto"
+        />
+        <h1 style="margin: 0; font-size: 24px; font-weight: 700">Welcome to Myntpe | System User</h1>
+      </div>
+      <div
+        style="
+          background-color: #fff;
+          padding: 30px;
+          border-radius: 0 0 10px 10px;
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        "
+      >
+        <h2 style="margin-top: 0; font-size: 24px; font-weight: 600">Dear, <%= name %>!</h2>
+        <p style="line-height: 1.6">
+          We're excited to have you on board as system user (<%= role %>) and we can't wait to start working together.
+        </p>
+        <p style="line-height: 1.6">
+          Your sytem user account has been set up and you can now access our platform at :
+          <br />
+          <a href="https:/finfan.com/authenticate/login" style="color: #111111; text-decoration: none">
+            https:/finfan.com/authenticate/login
+          </a>
+        </p>
+        <p style="line-height: 1.6">Your login credentials have been shared to you through this email</p>
+        <div style="background-color: #f4f4f4; padding: 20px; border-radius: 5px; margin-top: 20px">
+          <h3 style="margin-top: 0; font-size: 18px; font-weight: 600">Your Login Credentials</h3>
+          <p style="margin-bottom: 5px">Username: <%= userId %></p>
+          <p style="margin-bottom: 5px">Password: <%= password %></p>
+        </div>
+        <p style="line-height: 1.6">Regards,</p>
+        <p style="line-height: 1.6">FinFan</p>
+      </div>
+      <div style="background-color: #f4f4f4; color: #666; padding: 20px; text-align: center; font-size: 14px">
+        <p>Myntpe. All rights reserved.</p>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": "2025-04-29T19:45:05.519Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/68010fd6d788cfe9acb39687?populate=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:45:05.576Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/68010fd6d788cfe9acb39687?populate=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:45:48.794Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/68010fd6d788cfe9acb39687?populate=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:45:48.907Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/cc/token",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:46:12.270Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/68010fd6d788cfe9acb39687?populate=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:46:12.430Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/68010fd6d788cfe9acb39687?populate=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:46:15.893Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::ffff:127.0.0.1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/statistics?isSwift=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:46:29.628Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/68010fd6d788cfe9acb39687?populate=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:46:29.696Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/68010fd6d788cfe9acb39687?populate=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:46:59.076Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/68010fd6d788cfe9acb39687?populate=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:46:59.156Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/68010fd6d788cfe9acb39687?populate=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  {
+    "timestamp": "2025-04-29T19:47:02.735Z",
+    "userId": "68010fd6d788cfe9acb39687",
+    "expectedIP": "::1",
+    "currentIP": "::1",
+    "reason": "IP Matched Log",
+    "path": "/api/v1/users/statistics?isSwift=",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  }
+]

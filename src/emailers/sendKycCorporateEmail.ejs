@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Submission of KYC Documents | FinFan</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        color: #111111;
+      }
+      .container {
+        max-width: 700px;
+        margin: auto;
+        padding: 20px;
+        border: 1px solid #eee;
+        border-radius: 10px;
+      }
+      h2 {
+        color: #111111;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      a {
+        color: #1a73e8;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .footer {
+        margin-top: 30px;
+        font-size: 12px;
+        color: #777;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>
+        [BestWay] Submission of KYC Documents for <%= merchantName || "Merchant"
+        %>
+      </h2>
+
+      <p>Dear <%= bankContactName || "KYC Department" %>,</p>
+
+      <p>I hope this message finds you well.</p>
+
+      <p>
+        Please find below the list of KYC documents submitted for the Individual
+        account of <strong><%= merchantName || "Merchant" %></strong>.
+      </p>
+
+      <h3>Submitted Documents:</h3>
+      <ul>
+        <% const docs = businessDetails?.documents || {}; %>
+      
+        <% if (docs.legalowners) { %>
+          <li><a href="<%= docs.legalowners %>">Legal Owners Document</a></li>
+        <% } %>
+      
+        <% if (docs.ownershipStructure) { %>
+          <li><a href="<%= docs.ownershipStructure %>">Ownership Structure</a></li>
+        <% } %>
+      
+        <% if (docs.articleAssociation) { %>
+          <li><a href="<%= docs.articleAssociation %>">Articles of Association</a></li>
+        <% } %>
+      
+        <% if (docs.ammendment) { %>
+          <li><a href="<%= docs.ammendment %>">Amendment Document</a></li>
+        <% } %>
+      
+        <% if (docs.directorRegister) { %>
+          <li><a href="<%= docs.directorRegister %>">Director Register</a></li>
+        <% } %>
+      
+        <% if (docs.sharehodlerRegister) { %>
+          <li><a href="<%= docs.sharehodlerRegister %>">Shareholder Register</a></li>
+        <% } %>
+      
+        <% if (docs.prodductsAndServices) { %>
+          <li><a href="<%= docs.prodductsAndServices %>">Products & Services</a></li>
+        <% } %>
+      
+        <% if (docs.incCertificate) { %>
+          <li><a href="<%= docs.incCertificate %>">Incorporation Certificate</a></li>
+        <% } %>
+      
+        <% if (docs.otherIdDocs && docs.otherIdDocs.length) { %>
+          <% docs.otherIdDocs.forEach((doc, index) => { %>
+            <li><a href="<%= doc %>">Other ID Document <%= index + 1 %></a></li>
+          <% }) %>
+        <% } %>
+      
+        <% if (docs.accOpenForm) { %>
+          <li><a href="<%= docs.accOpenForm %>">Account Opening Form</a></li>
+        <% } %>
+      
+        <% if (docs.accFoundersForm) { %>
+          <li><a href="<%= docs.accFoundersForm %>">Founders Form</a></li>
+        <% } %>
+      
+        <% if (docs.accShareholderForm) { %>
+          <li><a href="<%= docs.accShareholderForm %>">Shareholder Form</a></li>
+        <% } %>
+      
+        <% if (docs.cifDocs && docs.cifDocs.length) { %>
+          <% docs.cifDocs.forEach((doc, index) => { %>
+            <li><a href="<%= doc %>">CIF Document <%= index + 1 %></a></li>
+          <% }) %>
+        <% } %>
+      </ul>
+      
+
+      <p>
+        If you have any questions or need further information, please do not
+        hesitate to contact us.
+      </p>
+
+      <p>Best regards,</p>
+      <p>
+        <strong>The BestWay KYC Team</strong><br />Email: support@bestway.com
+      </p>
+
+      <div class="footer">
+        This is an automated message. Please do not reply to this email.
+      </div>
+    </div>
+
+    <div
+      style="
+        background-color: #f4f4f4;
+        color: #666;
+        padding: 20px;
+        text-align: center;
+        font-size: 14px;
+      "
+    >
+      <p>Myntpe. All rights reserved.</p>
+    </div>
+  </body>
+</html>
